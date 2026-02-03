@@ -1,11 +1,27 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# 🌌 CalMax: The Sovereign Engine
 
-  <h1>Built with AI Studio</h2>
+**CalMax** is not just a calculator; it is a "Computational OS" designed with the aesthetic precision of a high-end architectural firm and the logical rigors of a mainframe. It transforms raw data into strategic insights using a modular engine architecture and Google's Gemini AI.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 💎 The Vision
+In an era of cluttered interfaces, **CalMax** provides "Volumetric Utility." Every interaction is tactile, every result is interpreted by AI, and every module is built to solve high-stakes problems—from venture capital runway to projectile physics.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 🚀 Deployment Ready
+- **Zero-Build Architecture:** Optimized for ESM-native loading.
+- **Glassmorphic UI:** dark-mode first, featuring `backdrop-filter` and custom Bezier curves.
+- **AI-Augmented:** Direct integration with `gemini-3-flash-preview` for strategic summaries.
+- **Mobile Responsive:** A dedicated "Workspace" view for calculation on the go.
 
-</div>
+## 🛠 Feature Modules
+- **Mainframe Dashboard:** Real-time system status, Pomodoro focus engines, and Task sub-routines.
+- **Finance Suite:** Mortgage, SIP, CAGR, and Venture Runway solvers.
+- **Health Nexus:** BMR, Body Fat (US Navy Method), and Sleep Cycle optimization.
+- **Math & Engineering:** Matrix operations, Symbolic derivatives, and Projectile Motion.
+
+## 📂 Project Structure
+- `/services`: Core logic for computation and AI integration.
+- `/components`: High-fidelity UI components (Sidebar, Workspace, Dashboard).
+- `/calculators`: The logic domain, separated by industry.
+
+## ⚖️ License
+MIT. Engineered for the future.

@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, viewport-fit=cover" />
+    <title>Cal Max | The Computational OS</title>
+    <meta name="description" content="Premium computation platform with tactile illustrative depth." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              accent: 'var(--accent-color)',
+              brand: {
+                500: 'var(--accent-color)',
+                600: 'var(--accent-color-dark)',
+              },
+              dark: {
+                bg: 'var(--bg-primary)',
+                surface: 'var(--bg-secondary)',
+                border: 'var(--border-color)'
+              }
+            },
+            animation: {
+              'fade-up': 'fade-up 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+              'float': 'float 5s ease-in-out infinite',
+              'pulse-glow': 'pulse-glow 3s ease-in-out infinite',
+            },
+            keyframes: {
+              'fade-up': {
+                '0%': { opacity: '0', transform: 'translateY(24px) scale(0.96)' },
+                '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
+              },
+              'float': {
+                '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
+                '50%': { transform: 'translateY(-12px) rotate(1deg)' },
+              },
+              'pulse-glow': {
+                '0%, 100%': { filter: 'drop-shadow(0 0 8px var(--accent-glow))' },
+                '50%': { filter: 'drop-shadow(0 0 24px var(--accent-glow))' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --accent-color: #6366f1;
+        --accent-color-dark: #4f46e5;
+        --accent-glow: rgba(99, 102, 241, 0.4);
+        --bg-primary: #f8fafc;
+        --bg-secondary: #ffffff;
+        --border-color: #0f172a;
+        --shadow-color: #0f172a;
+        --tactile-shadow: 0 0 0 4px var(--border-color), 8px 8px 0 0 var(--shadow-color);
+        --tactile-shadow-hover: 0 0 0 4px var(--border-color), 12px 12px 0 0 var(--shadow-color);
+        --tactile-shadow-active: 0 0 0 4px var(--border-color), 2px 2px 0 0 var(--shadow-color);
+      }
+      
+      .dark {
+        --bg-primary: #020617;
+        --bg-secondary: #0f172a;
+        --border-color: #ffffff;
+        --shadow-color: rgba(99, 102, 241, 0.3);
+        --tactile-shadow: 0 0 0 4px #ffffff, 8px 8px 0 0 #ffffff;
+        --tactile-shadow-hover: 0 0 0 4px #ffffff, 12px 12px 0 0 #ffffff;
+        --tactile-shadow-active: 0 0 0 4px #ffffff, 2px 2px 0 0 #ffffff;
+      }
+      
+      body { 
+        font-family: 'Plus Jakarta Sans', sans-serif; 
+        -webkit-font-smoothing: antialiased;
+        background-color: var(--bg-primary);
+        color: var(--border-color);
+        overflow-x: hidden;
+      }
+      
+      .mono { font-family: 'JetBrains Mono', monospace; }
+      
+      /* THE ILLUSTRATIVE DEPTH SYSTEM */
+      .depth-card {
+        background: var(--bg-secondary);
+        border-radius: 2.5rem;
+        box-shadow: var(--tactile-shadow);
+        transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .depth-card::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at center, rgba(255,255,255,0.05) 0%, transparent 70%);
+        pointer-events: none;
+      }
+
+      .depth-card:hover {
+        transform: translate(-4px, -4px);
+        box-shadow: var(--tactile-shadow-hover);
+      }
+
+      .depth-button {
+        border-radius: 1.25rem;
+        box-shadow: 0 0 0 3px var(--border-color), 4px 4px 0 0 var(--border-color);
+        transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      .depth-button:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 0 0 0 3px var(--border-color), 6px 6px 0 0 var(--border-color);
+      }
+
+      .depth-button:active {
+        transform: translate(3px, 3px);
+        box-shadow: 0 0 0 3px var(--border-color), 1px 1px 0 0 var(--border-color);
+      }
+
+      .lcd-viewport {
+        background: #10b981;
+        border: 4px solid var(--border-color);
+        box-shadow: inset 6px 6px 0 0 rgba(0,0,0,0.1);
+        color: #064e3b;
+        position: relative;
+      }
+
+      .lcd-viewport::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: repeating-linear-gradient(0deg, rgba(0,0,0,0.05) 0px, rgba(0,0,0,0.05) 1px, transparent 1px, transparent 2px);
+        pointer-events: none;
+      }
+
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+      .fluid-title {
+        font-size: clamp(2.5rem, 8vw, 6rem);
+        line-height: 0.85;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom": "https://esm.sh/react-dom@^19.2.4",
+        "react-dom/client": "https://esm.sh/react-dom@^19.2.4/client",
+        "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+        "recharts": "https://esm.sh/recharts@^3.7.0",
+        "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "react/": "https://esm.sh/react@^19.2.4/"
+      }
+    }
+    </script>
+  </head>
+  <body class="selection:bg-indigo-500 selection:text-white">
+    <div id="root"></div>
+  </body>
+</html>

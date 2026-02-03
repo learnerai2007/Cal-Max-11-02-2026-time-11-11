@@ -1,0 +1,7 @@
+{
+  "name": "CalMax | The Sovereign Engine",
+  "description": "A high-fidelity computational OS designed for orchestrating reality through pure logic. Precision-engineered for founders, engineers, and architects.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
